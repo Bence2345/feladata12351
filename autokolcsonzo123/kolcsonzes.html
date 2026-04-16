@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Autókölcsönző</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+	<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+	<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+	<div class="table_container_center">
+		<div class="table_container">
+			<p class="fs-2 fw-bolder">Képlink módosítása</p>
+			<form id="kep-modositas-form">
+				<div class="form-group">
+					<label for="valaszto">Autó kiválasztása</label>
+					<select id="valaszto" class="form-select" required>
+						<option value="" selected disabled>Válassz</option>
+						<option value="" selected disabled>Mazda</option>
+						<option value="" selected disabled>Opel</option>
+					</select>
+					<br>
+					<label for="uj-link">Új képlink</label>
+					<input type="text" class="form-control" id="uj-link" placeholder="a.jpg vagy https://.." required>
+				</div>
+				<br>
+				<button type="submit" class="btn btn-primary btn-block">Mentés</button>
+			</form>
+		</div>
+	</div>
+</body>
+</html>
